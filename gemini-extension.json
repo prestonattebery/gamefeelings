@@ -1,0 +1,10 @@
+{
+  "name": "gamefeelings",
+  "version": "1.0.0",
+  "description": "Real game UI and gameplay clips your agent can search and see, frame by frame.",
+  "mcpServers": {
+    "gamefeelings": {
+      "httpUrl": "https://gamefeelings.web.app/mcp"
+    }
+  }
+}

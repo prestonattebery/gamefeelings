@@ -54,11 +54,27 @@ Run **MCP: Add Server**, choose **HTTP** and paste `https://gamefeelings.web.app
 
 ### Gemini CLI
 
+Install the extension from this repo:
+
+```sh
+gemini extensions install https://github.com/prestonattebery/gamefeelings
+```
+
+Or add the server directly:
+
 ```sh
 gemini mcp add --transport http gamefeelings https://gamefeelings.web.app/mcp
 ```
 
 Then start `gemini` and run `/mcp auth gamefeelings`.
+
+### Cline
+
+Add this to `cline_mcp_settings.json`, then connect and sign in when Cline asks. [llms-install.md](llms-install.md) has the details.
+
+```json
+{ "mcpServers": { "gamefeelings": { "type": "streamableHttp", "url": "https://gamefeelings.web.app/mcp" } } }
+```
 
 ### Zed
 
