@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "gamefeelings": {
+      "type": "streamable-http",
+      "url": "https://gamefeelings.web.app/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://gamefeelings.web.app/oauth/authorize",
+            "tokenUrl": "https://gamefeelings.web.app/oauth/token",
+            "registrationUrl": "https://gamefeelings.web.app/oauth/register",
+            "client": { "mode": "dcr" }
+          }
+        }
+      }
+    }
+  }
+}

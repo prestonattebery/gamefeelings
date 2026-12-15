@@ -1,0 +1,8 @@
+{
+  "name": "gamefeelings",
+  "owner": { "name": "GameFeelings", "url": "https://www.gamefeelings.net" },
+  "metadata": { "description": "Game UI and gameplay references for AI agents." },
+  "plugins": [
+    { "name": "gamefeelings", "source": "./plugins/gamefeelings", "description": "Search real game UI and gameplay clips and let your agent look at the actual frames before it builds yours." }
+  ]
+}
