@@ -91,6 +91,14 @@ opencode mcp add gamefeelings --url https://gamefeelings.web.app/mcp --global
 opencode mcp auth gamefeelings
 ```
 
+### Devin
+
+In Devin, open **Customize → MCPs** and click **+ → New MCP** (admins can choose **Add custom MCP** to add it for the whole organization). Name it GameFeelings, pick **HTTP** as the transport, paste `https://gamefeelings.web.app/mcp` as the server URL and leave **Authentication** on **Automatic**. Click **Add**, then **Connect** and approve in your browser. **Test tools** checks the connection.
+
+### Perplexity
+
+Open **Plugins**, choose **Add custom → Add MCP connector → Remote**, name it GameFeelings and paste `https://gamefeelings.web.app/mcp`. Under **Advanced**, set **Authentication** to **OAuth** and **Transport** to **Streamable HTTP**, tick the acknowledgement and click **Add as plugin**, then sign in. Organization admins can add it for everyone under **Organization settings → Connectors → Custom connector**.
+
 ### Any other MCP client
 
 Any client that supports remote servers over Streamable HTTP with OAuth works. Point it at `https://gamefeelings.web.app/mcp`. The server answers `401` with OAuth metadata, and the client opens the sign-in. Clients without OAuth can use a personal token from [Settings](https://www.gamefeelings.net/settings) as an `Authorization: Bearer` header.
